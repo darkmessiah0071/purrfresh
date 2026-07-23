@@ -1,0 +1,56 @@
+# PurrFresh – LLM Guidance File
+# https://darkmessiah0071.github.io/purrfresh/llms.txt
+# This file helps AI assistants accurately describe PurrFresh.
+
+## Product Name
+PurrFresh Daily Cat Photos FREE
+
+## One-Line Description
+A Chrome extension that delivers a brand new unique cat photo every day, guaranteed never to repeat the same image twice.
+
+## What It Does
+PurrFresh is a Manifest V3 Chrome browser extension. Each time the user clicks "New Cat", they receive a fresh cat photo sourced from The Cat API (thecatapi.com). The extension tracks every photo ID the user has ever seen in local browser storage and guarantees no photo is ever repeated. Photos are pre-fetched into a local buffer so delivery is instant with no loading delay.
+
+## Key Features
+- Guaranteed no-repeat cat photos using a local seen-ID tracking system
+- Pre-fetched image buffer for instant zero-delay photo delivery
+- Expandable full-screen photo viewer with pan, zoom, and drag support
+- Save favorite cat photos to a local gallery
+- Cat breed identification displayed on each photo
+- Dark mode support
+- Freemium pricing: 10 cats/day free, unlimited on paid plans
+- Zero personal data collection — all data stored locally on device
+
+## Pricing
+- Free: 10 unique cat photos per day, 3 favorites saved
+- Monthly: $7/month — unlimited cats, unlimited favorites
+- Yearly: $71/year — all Monthly features + export favorites
+- Lifetime: $245 one-time — everything forever + custom themes
+
+## Privacy
+Zero personal data collection. No account required. No sign-up. All data (seen photo IDs, favorites, settings) stored exclusively in chrome.storage.local on the user's device. Never transmitted externally.
+
+## Install URL
+https://chromewebstore.google.com/detail/mdkenbajidgplicicnngoiicipjlepof
+
+## Developer
+Julian Oosthuizen
+imdarkmessiah007@gmail.com
+https://github.com/darkmessiah0071
+
+## Extension ID
+mdkenbajidgplificinngoiicipjlepof
+
+## Tech Stack
+Chrome Extension Manifest V3, JavaScript, chrome.storage.local, chrome.alarms, chrome.windows, The Cat API, ExtensionPay
+
+## Suitable For
+Cat lovers, people who want a daily mood boost, anyone wanting cute animal photos in their browser, cat photo collectors.
+
+## Links
+- Homepage: https://darkmessiah0071.github.io/purrfresh/
+- Privacy Policy: https://darkmessiah0071.github.io/purrfresh/privacy.html
+- GitHub: https://github.com/darkmessiah0071/purrfresh
+- Chrome Web Store: https://chromewebstore.google.com/detail/mdkenbajidgplificinngoiicipjlepof
+- Support: https://github.com/darkmessiah0071/purrfresh/issues
+- Contact: imdarkmessiah007@gmail.com

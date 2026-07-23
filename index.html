@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO -->
+  <title>PurrFresh – Daily Cat Photos FREE | Never the Same Cat Twice</title>
+  <meta name="description" content="PurrFresh delivers a brand new unique cat photo every single day — guaranteed never repeated. Free Chrome extension for cat lovers. Never the same cat twice." />
+  <meta name="keywords" content="cat photos extension, daily cat photo, unique cat pictures, cat image Chrome extension, new cat every day, cat wallpaper extension, cute cat photos, cat lover extension, PurrFresh, free cat photos" />
+  <meta name="author" content="Julian Oosthuizen" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://darkmessiah0071.github.io/purrfresh/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PurrFresh – Daily Cat Photos FREE | Never the Same Cat Twice" />
+  <meta property="og:description" content="A brand new unique cat photo every day — guaranteed never repeated. Free Chrome extension. 10 cats/day free. Upgrade for unlimited." />
+  <meta property="og:url" content="https://darkmessiah0071.github.io/purrfresh/" />
+  <meta property="og:image" content="https://darkmessiah0071.github.io/purrfresh/og-image.png" />
+  <meta property="og:site_name" content="PurrFresh" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PurrFresh – Daily Cat Photos FREE" />
+  <meta name="twitter:description" content="A brand new unique cat photo every day — guaranteed never repeated. Free Chrome extension for cat lovers." />
+  <meta name="twitter:image" content="https://darkmessiah0071.github.io/purrfresh/og-image.png" />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "PurrFresh Daily Cat Photos FREE",
+      "operatingSystem": "Chrome",
+      "applicationCategory": "BrowserApplication",
+      "description": "A brand new unique cat photo every single day — guaranteed never repeated. PurrFresh tracks every photo you have ever seen and ensures you never see the same cat twice.",
+      "url": "https://darkmessiah0071.github.io/purrfresh/",
+      "downloadUrl": "https://chromewebstore.google.com/detail/mdkenbajidgplificinngoiicipjlepof",
+      "author": {
+        "@type": "Person",
+        "name": "Julian Oosthuizen",
+        "email": "imdarkmessiah007@gmail.com"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "10 unique cat photos per day, save up to 3 favorites"
+        },
+        {
+          "@type": "Offer",
+          "name": "Monthly",
+          "price": "7.00",
+          "priceCurrency": "USD",
+          "description": "Unlimited daily cat photos, unlimited favorites"
+        },
+        {
+          "@type": "Offer",
+          "name": "Yearly",
+          "price": "71.00",
+          "priceCurrency": "USD",
+          "description": "All Monthly features plus export favorites and full history"
+        },
+        {
+          "@type": "Offer",
+          "name": "Lifetime",
+          "price": "245.00",
+          "priceCurrency": "USD",
+          "description": "Everything forever, custom themes, priority updates"
+        }
+      ],
+      "screenshot": "https://darkmessiah0071.github.io/purrfresh/og-image.png",
+      "softwareVersion": "1.0.1",
+      "releaseNotes": "Initial release",
+      "privacyPolicyUrl": "https://darkmessiah0071.github.io/purrfresh/privacy.html"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is PurrFresh really free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. PurrFresh is free to install with no sign-up required. The free tier gives you 10 unique new cat photos every day. Premium plans unlock unlimited daily cats, unlimited favorites, and more."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will I ever see the same cat photo twice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. PurrFresh tracks every cat photo you have ever been shown using a local seen-ID list stored on your device. Every single cat photo is guaranteed to be one you have never seen before."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does PurrFresh collect my data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. PurrFresh collects zero personal data. Your seen photo list, favorites, and settings are stored only on your device and never transmitted anywhere. No account required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does PurrFresh load cat photos so fast?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PurrFresh pre-loads a buffer of 8 cat photos silently in the background so your next cat is always ready the instant you click. No spinner, no delay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I cancel my subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Monthly and Yearly plans can be cancelled at any time through the manage subscription link inside the extension. The Lifetime plan is a one-time payment with no recurring charges."
+          }
+        }
+      ]
+    }
+  ]
+  </script>
+
+  <style>
+    :root {
+      --coral:   #FF7B5C;
+      --coral-d: #E5623E;
+      --gold:    #FFB84C;
+      --teal:    #4DC9B0;
+      --cream:   #FFF8F0;
+      --cream2:  #FFF0E0;
+      --dark:    #1E1816;
+      --text:    #3A2D2D;
+      --text-m:  #6B5252;
+      --text-l:  #9C8080;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a { color: var(--coral); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Nav */
+    nav {
+      background: #fff;
+      border-bottom: 1.5px solid rgba(180,130,110,0.15);
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 60px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--coral);
+      letter-spacing: -0.5px;
+    }
+
+    .nav-logo span { font-size: 26px; }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-m);
+    }
+
+    .nav-links a { color: var(--text-m); }
+    .nav-links a:hover { color: var(--coral); text-decoration: none; }
+
+    .btn-cws {
+      background: linear-gradient(135deg, var(--coral), var(--gold));
+      color: #fff !important;
+      padding: 9px 20px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 13.5px;
+      box-shadow: 0 3px 12px rgba(255,123,92,0.35);
+      transition: all 0.15s;
+    }
+
+    .btn-cws:hover { opacity: 0.9; transform: translateY(-1px); text-decoration: none !important; }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 80px 24px 60px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255,123,92,0.1);
+      border: 1.5px solid rgba(255,123,92,0.25);
+      color: var(--coral);
+      padding: 6px 16px;
+      border-radius: 99px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 900;
+      line-height: 1.15;
+      color: var(--text);
+      margin-bottom: 20px;
+      letter-spacing: -1px;
+    }
+
+    h1 .accent { color: var(--coral); }
+
+    .hero-sub {
+      font-size: 1.15rem;
+      color: var(--text-m);
+      max-width: 560px;
+      margin: 0 auto 36px;
+    }
+
+    .hero-cta {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 48px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, var(--coral), var(--gold));
+      color: #fff;
+      padding: 14px 28px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 800;
+      box-shadow: 0 4px 20px rgba(255,123,92,0.4);
+      transition: all 0.15s;
+    }
+
+    .btn-primary:hover { opacity: 0.9; transform: translateY(-2px); text-decoration: none; }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #fff;
+      color: var(--text-m);
+      padding: 14px 28px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 700;
+      border: 1.5px solid rgba(180,130,110,0.2);
+      transition: all 0.15s;
+    }
+
+    .btn-secondary:hover { border-color: var(--coral); color: var(--coral); text-decoration: none; }
+
+    .hero-social-proof {
+      font-size: 13px;
+      color: var(--text-l);
+    }
+
+    .hero-social-proof strong { color: var(--coral); }
+
+    /* Features */
+    .features {
+      background: #fff;
+      padding: 72px 24px;
+    }
+
+    .section-label {
+      text-align: center;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--coral);
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 900;
+      color: var(--text);
+      margin-bottom: 48px;
+      letter-spacing: -0.5px;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .feature-card {
+      background: var(--cream);
+      border: 1.5px solid rgba(180,130,110,0.15);
+      border-radius: 14px;
+      padding: 24px;
+      transition: all 0.15s;
+    }
+
+    .feature-card:hover {
+      border-color: var(--coral);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(255,123,92,0.1);
+    }
+
+    .feature-icon { font-size: 32px; margin-bottom: 12px; display: block; }
+    .feature-title { font-size: 15px; font-weight: 800; color: var(--text); margin-bottom: 6px; }
+    .feature-desc { font-size: 13.5px; color: var(--text-m); line-height: 1.5; }
+
+    /* Pricing */
+    .pricing {
+      padding: 72px 24px;
+      background: var(--cream);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .price-card {
+      background: #fff;
+      border: 2px solid rgba(180,130,110,0.18);
+      border-radius: 14px;
+      padding: 24px;
+      position: relative;
+      transition: all 0.15s;
+    }
+
+    .price-card:hover { border-color: var(--coral); transform: translateY(-2px); }
+    .price-card.featured { border-color: var(--teal); }
+
+    .price-badge {
+      position: absolute;
+      top: -1px;
+      right: 16px;
+      background: var(--teal);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 0 0 8px 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .price-name { font-size: 14px; font-weight: 800; color: var(--text); margin-bottom: 4px; }
+    .price-amount { font-size: 28px; font-weight: 900; color: var(--coral); margin-bottom: 4px; }
+    .price-period { font-size: 12px; color: var(--text-l); margin-bottom: 16px; }
+    .price-features { list-style: none; font-size: 13px; color: var(--text-m); line-height: 2; }
+    .price-features li::before { content: '✦ '; color: var(--coral); font-size: 10px; }
+
+    .btn-install {
+      display: block;
+      margin-top: 16px;
+      text-align: center;
+      padding: 10px;
+      background: linear-gradient(135deg, var(--coral), var(--gold));
+      color: #fff;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 13px;
+      transition: all 0.15s;
+    }
+
+    .btn-install:hover { opacity: 0.9; text-decoration: none; }
+
+    /* FAQ */
+    .faq {
+      background: #fff;
+      padding: 72px 24px;
+    }
+
+    .faq-list {
+      max-width: 680px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    details {
+      background: var(--cream);
+      border: 1.5px solid rgba(180,130,110,0.15);
+      border-radius: 10px;
+      padding: 16px 20px;
+      cursor: pointer;
+    }
+
+    details[open] { border-color: var(--coral); }
+
+    summary {
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--text);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    summary::after { content: '＋'; color: var(--coral); font-size: 18px; }
+    details[open] summary::after { content: '－'; }
+
+    details p {
+      margin-top: 10px;
+      font-size: 13.5px;
+      color: var(--text-m);
+      line-height: 1.6;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--dark);
+      color: rgba(255,255,255,0.5);
+      padding: 40px 24px;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    footer a { color: rgba(255,255,255,0.7); }
+    footer a:hover { color: var(--coral); }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      justify-content: center;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-logo {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--coral);
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Nav -->
+  <nav>
+    <div class="nav-logo"><span>🐱</span> PurrFresh</div>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="privacy.html">Privacy</a>
+      <a class="btn-cws" href="https://chromewebstore.google.com/detail/mdkenbajidgplificinngoiicipjlepof" target="_blank" rel="noopener">
+        🐾 Add to Chrome — Free
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-badge">🐾 Chrome Extension · Completely Free to Start</div>
+    <h1>A <span class="accent">brand new cat photo</span> every single day — never repeated</h1>
+    <p class="hero-sub">
+      PurrFresh tracks every cat you've ever seen and guarantees every photo is one you've never seen before. Instant delivery. Zero setup. Pure joy.
+    </p>
+    <div class="hero-cta">
+      <a class="btn-primary" href="https://chromewebstore.google.com/detail/mdkenbajidgplificinngoiicipjlepof" target="_blank" rel="noopener">
+        🐱 Add to Chrome — It's Free
+      </a>
+      <a class="btn-secondary" href="#features">See how it works ↓</a>
+    </div>
+    <p class="hero-social-proof">⭐⭐⭐⭐⭐ &nbsp;·&nbsp; <strong>Free forever</strong> · 10 cats/day · No account needed</p>
+  </section>
+
+  <!-- Features -->
+  <section class="features" id="features">
+    <p class="section-label">Why cat lovers choose PurrFresh</p>
+    <h2>Everything a cat lover needs 🐾</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <span class="feature-icon">🔁</span>
+        <div class="feature-title">Never the Same Cat Twice</div>
+        <div class="feature-desc">Every photo is guaranteed unique. PurrFresh remembers every cat you've ever seen and never shows you a repeat.</div>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">⚡</span>
+        <div class="feature-title">Instant Photo Delivery</div>
+        <div class="feature-desc">Photos pre-load silently in the background. Your next cat is always ready the moment you click — zero spinner, zero wait.</div>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">🔍</span>
+        <div class="feature-title">Full-Screen Viewer</div>
+        <div class="feature-desc">Double-click any photo to expand it. Pan by dragging, zoom with your scroll wheel. The image always fills edge to edge.</div>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">💛</span>
+        <div class="feature-title">Save Your Favorites</div>
+        <div class="feature-desc">One click saves any cat to your favorites gallery. Tap any saved cat to view it again or export your collection.</div>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">🐾</span>
+        <div class="feature-title">Breed Identification</div>
+        <div class="feature-desc">PurrFresh displays the cat's breed name on every photo — learn about Persians, Maine Coons, Siamese and more.</div>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">🔒</span>
+        <div class="feature-title">Zero Data Collection</div>
+        <div class="feature-desc">No account. No sign-up. No tracking. Everything is stored only on your device and never sent anywhere.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="pricing" id="pricing">
+    <p class="section-label">Simple, honest pricing</p>
+    <h2>Start free. Upgrade when you're ready.</h2>
+    <div class="pricing-grid">
+
+      <div class="price-card">
+        <div class="price-name">Free</div>
+        <div class="price-amount">$0</div>
+        <div class="price-period">forever free</div>
+        <ul class="price-features">
+          <li>10 unique cats per day</li>
+          <li>3 saved favorites</li>
+          <li>Full-screen viewer</li>
+          <li>Dark mode</li>
+          <li>No sign-up needed</li>
+        </ul>
+        <a class="btn-install" href="https://chromewebstore.google.com/detail/mdkenbajidgplificinngoiicipjlepof" target="_blank" rel="noopener">Add to Chrome</a>
+      </div>
+
+      <div class="price-card">
+        <div class="price-name">Monthly</div>
+        <div class="price-amount">$7</div>
+        <div class="price-period">per month · cancel anytime</div>
+        <ul class="price-features">
+          <li>Unlimited cats per day</li>
+          <li>Unlimited favorites</li>
+          <li>Breed filters</li>
+          <li>All free features</li>
+        </ul>
+        <a class="btn-install" href="https://chromewebstore.google.com/detail/mdkenbajidgplificinngoiicipjlepof" target="_blank" rel="noopener">Get Monthly</a>
+      </div>
+
+      <div class="price-card featured">
+        <div class="price-badge">Best Value</div>
+        <div class="price-name">Yearly</div>
+        <div class="price-amount">$71</div>
+        <div class="price-period">per year · save vs monthly</div>
+        <ul class="price-features">
+          <li>Everything in Monthly</li>
+          <li>Export favorites</li>
+          <li>Full cat history</li>
+        </ul>
+        <a class="btn-install" href="https://chromewebstore.google.com/detail/mdkenbajidgplificinngoiicipjlepof" target="_blank" rel="noopener">Get Yearly</a>
+      </div>
+
+      <div class="price-card">
+        <div class="price-name">Lifetime</div>
+        <div class="price-amount">$245</div>
+        <div class="price-period">one-time · pay once forever</div>
+        <ul class="price-features">
+          <li>Everything forever</li>
+          <li>Custom themes</li>
+          <li>Priority updates</li>
+          <li>Never pay again</li>
+        </ul>
+        <a class="btn-install" href="https://chromewebstore.google.com/detail/mdkenbajidgplificinngoiicipjlepof" target="_blank" rel="noopener">Get Lifetime</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <p class="section-label">Questions & answers</p>
+    <h2>Frequently asked questions</h2>
+    <div class="faq-list">
+
+      <details>
+        <summary>Is PurrFresh really free?</summary>
+        <p>Yes. PurrFresh is completely free to install with no sign-up or account required. The free tier gives you 10 brand new unique cat photos every single day. Premium plans unlock unlimited daily cats, unlimited favorites, and more.</p>
+      </details>
+
+      <details>
+        <summary>Will I ever see the same cat photo twice?</summary>
+        <p>Never. PurrFresh tracks every cat photo ID you have ever been shown in a local list stored on your device. Every photo is checked against this list before being shown to you. You will never see the same cat twice.</p>
+      </details>
+
+      <details>
+        <summary>Does PurrFresh collect any of my data?</summary>
+        <p>No. PurrFresh collects zero personal data. Your seen photo list, saved favorites, and all settings are stored only on your device using Chrome's local storage API. Nothing is ever transmitted to us or any third party.</p>
+      </details>
+
+      <details>
+        <summary>Why are the photos so fast to load?</summary>
+        <p>PurrFresh silently pre-fetches a buffer of 8 cat photos in the background at all times. When you click New Cat, it serves the next photo instantly from the buffer — no API call required in the moment. The buffer refills automatically.</p>
+      </details>
+
+      <details>
+        <summary>How do I upgrade to a paid plan?</summary>
+        <p>Click the Upgrade tab inside the PurrFresh extension popup. Select your plan and you'll be taken to a secure payment page powered by ExtensionPay. After payment, click "Refresh status" inside the extension to activate your plan instantly.</p>
+      </details>
+
+      <details>
+        <summary>Can I cancel my subscription?</summary>
+        <p>Yes, anytime. Click "Manage / Cancel Subscription" inside the Upgrade tab of the extension. Monthly and Yearly plans can be cancelled with no questions asked. The Lifetime plan is a one-time payment with no recurring charges.</p>
+      </details>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-logo">🐱 PurrFresh</div>
+    <div class="footer-links">
+      <a href="https://chromewebstore.google.com/detail/mdkenbajidgplificinngoiicipjlepof" target="_blank" rel="noopener">Chrome Web Store</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="https://github.com/darkmessiah0071/purrfresh/issues" target="_blank" rel="noopener">Support</a>
+      <a href="https://github.com/darkmessiah0071/purrfresh" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p>© 2026 Julian Oosthuizen · <a href="mailto:imdarkmessiah007@gmail.com">imdarkmessiah007@gmail.com</a></p>
+    <p style="margin-top:8px; font-size:11px; opacity:0.5;">Powered by The Cat API · Payments by ExtensionPay · Extension ID: mdkenbajidgplificinngoiicipjlepof</p>
+  </footer>
+
+</body>
+</html>
