@@ -1,11 +1,11 @@
-# PurrFresh Daily Cat Photos FREE
+# PurrFresh Daily Cat Photos
 
 A Chrome extension that shows you a brand new unique cat photo every day — guaranteed never to repeat.
 
-🔗 [Chrome Web Store](https://chromewebstore.google.com/detail/mdkenbajidgplificinngoiicipjlepof)
+🔗 [Chrome Web Store](https://chromewebstore.google.com/detail/mdkenbajidgplficinngoiicipjlepof)
 
 ## Privacy Policy
-[View Privacy Policy](https://github.com/darkmessiah0071/purrfresh/blob/main/PRIVACY_POLICY.md)
+[View Privacy Policy](https://darkmessiah0071.github.io/purrfresh/privacy.html)
 
 ## Support
 Email: imdarkmessiah007@gmail.com  

@@ -1,15 +1,15 @@
-# Privacy Policy — PurrFresh Daily Cat Photos FREE
+# Privacy Policy — PurrFresh Daily Cat Photos
 
 **Last updated:** March 2026  
 **Developer:** Julian Oosthuizen  
 **Contact:** imdarkmessiah007@gmail.com  
-**Extension ID:** mdkenbajidgplificinngoiicipjlepof
+**Extension ID:** mdkenbajidgplficinngoiicipjlepof
 
 ---
 
 ## 1. Overview
 
-PurrFresh Daily Cat Photos FREE ("the Extension") is a Chrome browser extension that displays unique cat photos fetched from The Cat API. This Privacy Policy explains what data the Extension collects, how it is used, and your rights regarding that data.
+PurrFresh Daily Cat Photos ("the Extension") is a Chrome browser extension that displays unique cat photos fetched from The Cat API. This Privacy Policy explains what data the Extension collects, how it is used, and your rights regarding that data.
 
 **Summary: We collect no personal data. Everything is stored locally on your device.**
 
@@ -66,7 +66,6 @@ The Extension requests the following Chrome permissions:
 |-----------|----------------|
 | `storage` | Saves your seen list, favorites, and settings locally on your device |
 | `alarms` | Resets the daily cat counter at midnight each day |
-| `tabs` | Opens the ExtensionPay payment page and cat viewer in a new tab/window |
 | `windows` | Opens the expandable cat viewer as a popup window |
 
 We do not request permissions to read your browsing history, access website content, capture your screen, or access your clipboard beyond explicitly user-triggered copy actions.
@@ -102,4 +101,4 @@ If you have questions about this Privacy Policy, please contact us at:
 
 ---
 
-*This privacy policy was written for the Chrome Web Store submission of PurrFresh Daily Cat Photos FREE (Extension ID: mdkenbajidgplificinngoiicipjlepof).*
+*This privacy policy was written for the Chrome Web Store submission of PurrFresh Daily Cat Photos (Extension ID: mdkenbajidgplficinngoiicipjlepof).*

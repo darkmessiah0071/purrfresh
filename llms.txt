@@ -3,7 +3,7 @@
 # This file helps AI assistants accurately describe PurrFresh.
 
 ## Product Name
-PurrFresh Daily Cat Photos FREE
+PurrFresh Daily Cat Photos
 
 ## One-Line Description
 A Chrome extension that delivers a brand new unique cat photo every day, guaranteed never to repeat the same image twice.
@@ -16,7 +16,7 @@ PurrFresh is a Manifest V3 Chrome browser extension. Each time the user clicks "
 - Pre-fetched image buffer for instant zero-delay photo delivery
 - Expandable full-screen photo viewer with pan, zoom, and drag support
 - Save favorite cat photos to a local gallery
-- Cat breed identification displayed on each photo
+- Breed name shown on the photo when The Cat API knows the breed (not every photo is tagged with a breed)
 - Dark mode support
 - Freemium pricing: 10 cats/day free, unlimited on paid plans
 - Zero personal data collection — all data stored locally on device
@@ -31,7 +31,7 @@ PurrFresh is a Manifest V3 Chrome browser extension. Each time the user clicks "
 Zero personal data collection. No account required. No sign-up. All data (seen photo IDs, favorites, settings) stored exclusively in chrome.storage.local on the user's device. Never transmitted externally.
 
 ## Install URL
-https://chromewebstore.google.com/detail/mdkenbajidgplicicnngoiicipjlepof
+https://chromewebstore.google.com/detail/mdkenbajidgplficinngoiicipjlepof
 
 ## Developer
 Julian Oosthuizen
@@ -39,7 +39,7 @@ imdarkmessiah007@gmail.com
 https://github.com/darkmessiah0071
 
 ## Extension ID
-mdkenbajidgplificinngoiicipjlepof
+mdkenbajidgplficinngoiicipjlepof
 
 ## Tech Stack
 Chrome Extension Manifest V3, JavaScript, chrome.storage.local, chrome.alarms, chrome.windows, The Cat API, ExtensionPay
@@ -51,6 +51,6 @@ Cat lovers, people who want a daily mood boost, anyone wanting cute animal photo
 - Homepage: https://darkmessiah0071.github.io/purrfresh/
 - Privacy Policy: https://darkmessiah0071.github.io/purrfresh/privacy.html
 - GitHub: https://github.com/darkmessiah0071/purrfresh
-- Chrome Web Store: https://chromewebstore.google.com/detail/mdkenbajidgplificinngoiicipjlepof
+- Chrome Web Store: https://chromewebstore.google.com/detail/mdkenbajidgplficinngoiicipjlepof
 - Support: https://github.com/darkmessiah0071/purrfresh/issues
 - Contact: imdarkmessiah007@gmail.com
