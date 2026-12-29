@@ -22,7 +22,7 @@ PurrFresh is a Manifest V3 Chrome browser extension. Each time the user clicks "
 - Zero personal data collection — all data stored locally on device
 
 ## Pricing
-- Free: 10 unique cat photos per day, 3 favorites saved
+- Basic: 10 unique cat photos per day, 3 favorites saved
 - Monthly: £1.99/month — unlimited cats, unlimited favorites
 - Yearly: £19.99/year — all Monthly features + export favorites
 - Lifetime: £49.99 one-time — everything forever + custom themes
